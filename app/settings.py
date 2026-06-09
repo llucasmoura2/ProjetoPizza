@@ -31,12 +31,20 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
+    'jazzmin',
+
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+
+    'Produtos',
+    'Clientes',
+    'Funcionarios',
+    'Pedidos',
+    'Mesas',
 ]
 
 MIDDLEWARE = [
@@ -115,3 +123,16 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
 STATIC_URL = 'static/'
+
+JAZZMIN_SETTINGS = {
+    "site_title": "Pizzaria Admin",
+    'welcome_sign': "Bem-vindo ao admin",
+
+    "shoe_sidebar": True,
+}
+
+AZZMIN_UI_TWEAKS = {
+    "navbar": "navbar-success",
+    "sidebar": "sidebar-dark-success",
+    "brand_colour": "navbar-success",
+}
