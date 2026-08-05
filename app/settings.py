@@ -125,14 +125,74 @@ USE_TZ = True
 STATIC_URL = 'static/'
 
 JAZZMIN_SETTINGS = {
-    "site_title": "Pizzaria Admin",
-    'welcome_sign': "Bem-vindo ao admin",
+    "site_title": "Sistema de Gestão",
+    "site_header": "Painel Administrativo",
+    "site_brand": "Sistema de Gestão",
+    "welcome_sign": "Bem-vindo ao Painel",
+    "copyright": "Lucas Moura",
 
-    "shoe_sidebar": True,
+    "site_logo": "img/logo.png",
+    "login_logo": "img/logo.png",
+    "login_logo_dark": "img/logo.png",
+
+    "show_sidebar": True,
+    "navigation_expanded": True,
+    "hide_apps": [],
+    "hide_models": [],
+
+    "order_with_respect_to": [
+        "produtos",
+        "pedidos",
+        "clientes",
+        "funcionarios",
+        "auth",
+    ],
+
+    "icons": {
+        "auth": "fas fa-users-cog",
+        "auth.user": "fas fa-user",
+
+        "produtos.Produto": "fas fa-box-open",
+        "categorias.Categoria": "fas fa-tags",
+        "marcas.Marca": "fas fa-copyright",
+        "fornecedores.Fornecedor": "fas fa-truck",
+
+        "pedidos.Pedido": "fas fa-shopping-cart",
+        "clientes.Cliente": "fas fa-user-tie",
+        "funcionarios.Funcionario": "fas fa-user-check",
+
+        "admin.LogEntry": "fas fa-history",
+    },
+
+    "changeform_format": "horizontal_tabs",
 }
 
-AZZMIN_UI_TWEAKS = {
+JAZZMIN_UI_TWEAKS = {
+    "theme": "darkly",
+
+    # "auto" = segue o tema do sistema
+    # "light" = sempre claro
+    # "dark" = sempre escuro
+    "default_theme_mode": "dark",
+
     "navbar": "navbar-success",
-    "sidebar": "sidebar-dark-success",
     "brand_colour": "navbar-success",
+
+    "sidebar": "sidebar-dark-success",
+
+    "sidebar_nav_small_text": False,
+    "sidebar_disable_expand": False,
+    "sidebar_nav_child_indent": True,
+    "sidebar_nav_compact_style": False,
+    "sidebar_nav_legacy_style": False,
+    "sidebar_nav_flat_style": False,
+
+    "button_classes": {
+        "primary": "btn-success",
+        "secondary": "btn-secondary",
+        "info": "btn-info",
+        "warning": "btn-warning",
+        "danger": "btn-danger",
+        "success": "btn-success",
+    },
 }
